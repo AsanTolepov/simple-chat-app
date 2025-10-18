@@ -1,0 +1,118 @@
+/* FAYL: static/style.css */
+
+/* Umumiy sahifa uchun stillar */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #e5ddd5; /* WhatsApp'ga o'xshash orqa fon */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Asosiy chat konteyneri */
+.chat-container {
+    width: 80%;
+    max-width: 800px;
+    height: 90vh;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Xabarlar ko'rinadigan qism (avtomatik scroll uchun) */
+#messages-container {
+    flex-grow: 1;
+    overflow-y: auto; /* Xabarlar ko'paysa, scroll paydo bo'ladi */
+    padding: 20px;
+    background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png'); /* WhatsApp foni */
+}
+
+/* Xabarlar ro'yxati (<ul>) */
+#messages {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* Xabarlarni vertikal joylashtirish */
+}
+
+/* Xabar pufakchasi uchun umumiy stil */
+.message-bubble {
+    max-width: 60%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 10px;
+    position: relative;
+    word-wrap: break-word; /* Uzun so'zlarni keyingi qatorga o'tkazish */
+}
+
+/* Boshqa foydalanuvchilarning xabarlari (chapda) */
+.other-message {
+    background-color: #ffffff; /* Oq rang */
+    align-self: flex-start; /* Chapga surish */
+    border-top-left-radius: 0; /* Chiroyliroq ko'rinish uchun */
+}
+
+/* Mening xabarlarim (o'ngda) */
+.my-message {
+    background-color: #dcf8c6; /* Yashil rang */
+    align-self: flex-end; /* O'ngga surish */
+    border-top-right-radius: 0; /* Chiroyliroq ko'rinish uchun */
+}
+
+/* Xabar matni ichidagi foydalanuvchi nomi */
+.message-bubble .username {
+    font-weight: bold;
+    color: #5b5b5b;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Xabar yuborilgan vaqt */
+.message-bubble .timestamp {
+    font-size: 0.75em;
+    color: #999;
+    text-align: right;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Xabar yozish formasi uchun stillar */
+#form {
+    display: flex;
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-top: 1px solid #ddd;
+}
+
+#input {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+#form button {
+    background-color: #075e54; /* Yashil tugma */
+    color: white;
+    border: none;
+    border-radius: 50%; /* Dumaloq tugma */
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#form button:hover {
+    background-color: #128c7e;
+}

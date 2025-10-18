@@ -1,0 +1,32 @@
+<!-- FAYL: templates/chat.html -->
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat xonasi: {{ room }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div id="username" style="display: none;">{{ username }}</div>
+    <div id="room" style="display: none;">{{ room }}</div>
+
+    <div class="chat-container">
+        <div id="messages-container">
+            <ul id="messages">
+                <!-- Xabarlar shu yerda paydo bo'ladi -->
+            </ul>
+        </div>
+        <form id="form" action="">
+            <input id="input" autocomplete="off" placeholder="Xabar yozing..." />
+            <button>➤</button>
+        </form>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
